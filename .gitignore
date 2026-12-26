@@ -1,0 +1,56 @@
+## --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json.bak
+.npm/
+.eslintcache
+
+## --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+## --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+## --- Database ---
+*.sqlite3
+*.db
+data/
+instance/
+
+## --- Docker ---
+*.log
+
+## --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+## --- Kubernetes / Monitoring ---
+# Keep configuration files under version control
+
+## --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+## --- Build output ---
+frontend/dist/
